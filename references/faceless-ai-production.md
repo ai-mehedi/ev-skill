@@ -75,7 +75,7 @@ Change visuals every 2–5 seconds; match every visual to the words (show what y
 | 4. Script | hook, open loops, re-hooks, climax, ending; written for the ear | `storytelling-retention.md` |
 | 5. Voice direction | mark pauses [pause], *emphasis*, pace notes in the script | this file |
 | 6. Visual plan | shot/graphic list per line, b-roll, SFX, music | `editing-visual.md` |
-| 7. Build visuals/video | if HyperFrames skills are installed: `hyperframes` (entry point), `hyperframes:faceless-explainer` (text → narrated explainer), `hyperframes:embedded-captions`, `media-use` (music, SFX, voiceover, images) | those skills |
+| 7. Build visuals/video | Enlighten Vibes pipeline: Google Flow images → depth layers (2.5D parallax) → Remotion edit with kinetic type. See section 8 of `channel-enlightenvibes.md` | channel file |
 | 8. Edit & polish | pacing, sound design, captions, retention check | `editing-visual.md` |
 | 9. Safety check | licenses, disclosure, facts, advertiser-friendly | `policies-safety.md` |
 | 10. Metadata & launch | description, chapters, end screen, Shorts cut-downs | `seo-algorithm.md`, `shorts.md` |

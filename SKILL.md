@@ -1,6 +1,6 @@
 ---
-name: youtube-viral
-description: World-class YouTube packaging, storytelling and growth skill. Use for anything YouTube - writing non-generic high-CTR titles, thumbnail concepts and briefs, hooks, retention-engineered scripts and storytelling, visual editing plans (pattern interrupts, b-roll, sound, pacing), YouTube SEO, deep algorithm/signal strategy, marketing strategy, channel audits, topic selection & research for Suggested/Browse, viral video ideas, channel growth, Shorts, and analytics diagnosis. Applies human psychology (curiosity gap, dopamine/reward prediction, loss aversion, identity, social proof) to make people click AND watch to the end. Triggers on "youtube", "title", "thumbnail", "hook", "script", "story", "retention", "CTR", "views", "viral", "shorts", "seo", "editing", "video idea", "channel growth", tuned for an AMERICAN (US) audience.
+name: enlightenvibes-youtube
+description: YouTube strategy skill for the Enlighten Vibes channel - a faceless, AI-voiced channel of US consumer and retail explainers (Walmart, Costco, Target, Amazon, prices, store policies). Use only for Enlighten Vibes (the US channel) - video ideas and topic research, YouTube titles and A/B title tests, thumbnail concepts, hooks and scripts, retention, editing plans, YouTube SEO and descriptions, Shorts, analytics, channel growth and monetization. For Smart Pound UK use smartpound-uk-youtube instead. Do not use for website SEO, blog posts or non-YouTube writing.
 ---
 
 # YouTube Viral Skill — Packaging, Psychology, Story, Retention, Growth
@@ -34,6 +34,7 @@ before answering. Read the file; don't work from memory.
 
 | Job | Read |
 |---|---|
+| **ALWAYS, for every task** — the channel itself: niche, viewer, title/thumbnail rules for consumer explainers, accuracy rules, Flow + Remotion pipeline | `references/channel-enlightenvibes.md` |
 | **ALWAYS, for every task** — the American viewer: US culture, values, what they click, TV-screen viewing, US English, FTC/COPPA, US calendar | `references/american-audience.md` |
 | Understand the viewer's mind, triggers, dopamine, why people click/stay/leave | `references/psychology.md` |
 | Titles (any language) — the anti-generic title engine | `references/titles.md` |
@@ -44,11 +45,11 @@ before answering. Read the file; don't work from memory.
 | SEO, metadata, descriptions, tags, chapters | `references/seo-algorithm.md` |
 | **Topic selection & research** to get into Suggested + Browse (audience cluster, outlier mining, idea DNA, parent videos, topic scoring) | `references/topic-selection.md` |
 | Video ideas, niche, viral growth, Shorts, analytics, A/B tests | `references/growth-strategy.md` |
-| **Faceless channel** production, AI voice/visuals, narration delivery, making videos with Claude (HyperFrames) | `references/faceless-ai-production.md` |
+| **Faceless channel** production, AI voice/visuals, narration delivery, making videos with Claude (Flow + Remotion) | `references/faceless-ai-production.md` |
 | **Shorts** — hooks, loops, structure, signals, Shorts→long-form bridge | `references/shorts.md` |
 | **Policies & safety** — strikes, copyright, fair use, reused/inauthentic content, AI disclosure, FTC | `references/policies-safety.md` |
 | **Monetization** — YPP requirements, RPM, sponsorships, affiliates, products | `references/monetization.md` |
-| A full video package from scratch | Read ALL files, then use the **Full Package** template below |
+| A full video package from scratch | channel file + american-audience + titles + thumbnails + storytelling-retention + editing-visual + seo-algorithm + policies-safety, then the **Full Package** template below. Open the others only if a section needs them. |
 
 ## Step 0 — Ask (or infer) the essentials
 
@@ -64,11 +65,10 @@ or make explicit assumptions and say so:
 
 ## Non-negotiable quality rules
 
-- **Faceless channel.** The user's channel is faceless and sometimes made with Claude. Always plan for
+0. **Faceless channel.** Enlighten Vibes is faceless and made with Claude. Always plan for
    narration, visuals and originality (`faceless-ai-production.md`) and check `policies-safety.md` before
-   recommending anything using others' footage, AI realism, or sensitive topics.
-
-0. **American-native.** The channel targets the US. Dollars, US units and spelling, US brands/places/
+   recommending anything using others' footage, AI realism, or claims about real companies.
+0b. **American-native.** The channel targets the US. Dollars, US units and spelling, US brands/places/
    culture, direct "I/you" framing, honest tone for a skeptical audience. Read `american-audience.md` first.
 
 1. **No generic AI words.** Never use the banned list in `references/titles.md`
@@ -134,5 +134,7 @@ CTR target, retention checkpoints, what to change if it underperforms in 24–48
 - The user may write to you in Bangla/Banglish or casual English — explain things to them simply,
   but ALL deliverables (titles, thumbnail text, hooks, scripts, descriptions) must be in natural
   **American English** for a US audience: dollars, US units, US spelling, US brands/places/culture.
+- **Time-sensitive numbers** in these files (viewing stats, revenue shares, policy dates) were true when written.
+  Before putting one in a script or relying on it for a decision, check it is still current, and say if you couldn't.
 - When something is a best practice and not a guaranteed rule, say so. YouTube changes; data from
   the user's own analytics beats any rule in these files.

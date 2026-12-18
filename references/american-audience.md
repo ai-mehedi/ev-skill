@@ -1,6 +1,6 @@
 # The American Viewer — Psychology, Culture & Behavior (US-Targeted Channels)
 
-This channel targets the **United States**. Every title, thumbnail, hook, story, reference, number and
+This channel (Enlighten Vibes) targets the **United States**. Stats below were current when written — re-check before quoting. Every title, thumbnail, hook, story, reference, number and
 joke must feel native to an American viewer. Read this file for EVERY task.
 
 ---
