@@ -1,0 +1,6 @@
+shot_id,part,vo_line,duration_s,shot_type_ref(08-map #),tool,palette_world,camera_move,graphic_template,sfx,asset_file,status
+0.1,COLD,"[SOUNDBITE] ""..."" ",6,1,ARCHIVE+AE,BW,C1 push-in,G5 kinetic quote,low hit,archive/coldopen_interview.mp4,todo
+0.2,COLD,"Since ___, ___ has become ___.",3,2,BLENDER,HOME,C4 orbit,G2 logo,hit+electric,blender/logo_hero_orbit.png,todo
+0.3,COLD,"But the story of what's going on behind the scenes is crazy.",3,3,BLENDER,HOME,C3 flythrough,G2 logo,big whoosh,blender/logo_macro.png,todo
+BRK1,BREAK,(music only),17,6,BLENDER+AE,HOME,C3 flythrough,G1 part title,riser+impact,ae/part01.mov,todo
+1.1,P1,"(dated opener)",3,7,FLOW,WARM,C1 dolly-in,,whoosh,flow/p1_01.mp4,todo
