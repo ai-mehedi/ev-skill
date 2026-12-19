@@ -106,6 +106,14 @@ Ordinary world → call → refusal/fear → struggle → lowest point → break
 
 ---
 
+### Telling a story segment (see the `storytelling` skill)
+- **Trailer** before a story: "A couple of years ago, I made an incredibly dumb decision."
+- **Zoom into one moment** with P.A.S.T.: **P**lace, **A**ction, **S**peech (quote it), **T**hought (raw inner monologue).
+- **One takeaway** at the end: "What I learned from that experience is ___." Never "the moral is."
+- Full method, checklist and examples: `.claude/skills/storytelling/SKILL.md`.
+
+---
+
 ## 5. Pacing & script craft
 
 - **Cut 20–30% of your first draft.** If a sentence doesn't add info, emotion, or a loop, delete it.
